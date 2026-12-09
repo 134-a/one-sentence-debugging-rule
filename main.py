@@ -4,6 +4,11 @@
 Competition: u-makoyo-del-the-one-sentence-debugging-rule-b76110ed
 Writes the single debugging rule to /output/entry.txt, exactly as authored.
 The file holds the rule only: no trailing newline, no extra text.
+
+Docstring clarified 2026-12-09 to state the trap and the move explicitly:
+the trap is blaming the code instead of questioning one's own assumption;
+the move is to start the search at that unchecked assumption. The rule
+text and the output logic are unchanged by this clarification.
 """
 
 from pathlib import Path
